@@ -2,13 +2,13 @@
 
 1. [RF001] Criar um perfil pessoal:  
 	* Entrada: serão requisitados os seguintes dados para a criação de um perfil pessoal: nome de usuário, apelido, e-mail e senha;   
-  	* Comportamento: o sistema deverá verificar se os dados inseridos são válidos. Caso forem, o usuário deverá ser cadastrado. Do contrário, não.  
+  	* Comportamento: o sistema deverá verificar se os dados inseridos são válidos. Caso forem, o usuário deverá ser cadastrado. Do contrário, não;  
 	* Saída: Página _web_ do perfil cadastrado ou mensagem de erro informando o porquê dos dados não serem aceitos.  
   
 2. [RF002] _Login_ de usuário:  
-	* Entrada: O usuário deverá inserir seus dados cadastrados na aplicação (e-mail e senha)   
+	* Entrada: O usuário deverá inserir seus dados cadastrados na aplicação (e-mail e senha);   
   	* Comportamento: O sistema deverá verificar se os dados inseridos estão ou não registrados nele e se as informações correspondem;  
-	* Saída: Página inicial do sistema ou mensagem de erro informando por que os dados não são válidos  
+	* Saída: Página inicial do sistema ou mensagem de erro informando por que os dados não são válidos.  
   
 3. [RF003] Gerenciar um perfil pessoal:  
 	* Entrada: Novas informações (alterações), como apelido ou senha;   
