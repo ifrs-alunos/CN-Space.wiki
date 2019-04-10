@@ -1,8 +1,8 @@
 **Requisitos Funcionais**
 
 1. [RF001] Criar um perfil pessoal:  
-	* Entrada: serão requisitados os seguintes dados para a criação de um perfil pessoal: nome de usuário, apelido, e-mail e senha;   
-  	* Comportamento: o sistema deverá verificar se os dados inseridos são válidos. Caso forem, o usuário deverá ser cadastrado. Do contrário, não;  
+	* Entrada: Serão requisitados os seguintes dados para a criação de um perfil pessoal: nome de usuário, apelido, e-mail e senha;   
+  	* Comportamento: O sistema deverá verificar se os dados inseridos são válidos. Caso forem, o usuário deverá ser cadastrado. Do contrário, não;  
 	* Saída: Página _web_ do perfil cadastrado ou mensagem de erro informando o porquê dos dados não serem aceitos.  
   
 2. [RF002] _Login_ de usuário:  
