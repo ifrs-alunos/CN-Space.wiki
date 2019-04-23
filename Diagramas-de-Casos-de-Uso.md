@@ -2,9 +2,9 @@
 
 **Administrador:**   
   
-![adm](https://i.imgur.com/gjpBrgGm.png)
+![adm](https://i.imgur.com/gjpBrgGh.png)
 
 
 **Usuário:**  
   
-![usuário](https://https://i.imgur.com/gl42cSsm.png)  
+![usuário](https://i.imgur.com/gl42cSsh.png)  
