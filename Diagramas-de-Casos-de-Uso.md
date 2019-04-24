@@ -9,7 +9,7 @@
   
 ![usuário](https://i.imgur.com/gl42cSsh.png)  
   
-## Segunda versão:  
+## Atualização da primeira versão:  
 **Administrador:**  
 ![adm](https://i.imgur.com/RlsUTq8.png)  
   
