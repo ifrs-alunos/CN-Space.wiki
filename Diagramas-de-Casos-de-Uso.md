@@ -8,3 +8,19 @@
 **Usuário:**  
   
 ![usuário](https://i.imgur.com/gl42cSsh.png)  
+  
+## Segunda versão:  
+**Administrador:**  
+![adm](https://i.imgur.com/RlsUTq8.png)  
+  
+**Usuário:**  
+![adm](https://i.imgur.com/QmhPixg.png)  
+  
+## Use-cases por categoria:  
+  
+** Conta/Cadastro **
+![conta/cadastro](https://i.imgur.com/IEnukRE.png)  
+  
+** Publicações **  
+![conteúdo](https://i.imgur.com/GQ31Ag7.png)
+
