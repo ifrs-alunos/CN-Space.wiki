@@ -18,7 +18,7 @@
   
 ## Use-cases por categoria:  
   
-**Conta/Cadastro**
+**Conta/Cadastro**  
 ![conta/cadastro](https://i.imgur.com/IEnukRE.png)  
   
 **Publicações**  
