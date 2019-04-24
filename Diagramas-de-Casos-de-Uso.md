@@ -16,7 +16,7 @@
 **Usuário:**  
 ![adm](https://i.imgur.com/QmhPixg.png)  
   
-## Use-cases por categoria:  
+## Use-cases por módulo:  
   
 ### **Conta/Cadastro**  
 ![conta/cadastro](https://i.imgur.com/IEnukRE.png)  
