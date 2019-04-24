@@ -18,9 +18,9 @@
   
 ## Use-cases por categoria:  
   
-**Conta/Cadastro**  
+### **Conta/Cadastro**  
 ![conta/cadastro](https://i.imgur.com/IEnukRE.png)  
   
-**Publicações**  
+### **Publicações**  
 ![conteúdo](https://i.imgur.com/GQ31Ag7.png)
 
