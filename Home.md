@@ -4,4 +4,4 @@
 
 ### [Diagramas de casos de uso](https://github.com/ifrs-alunos/CN-Space/wiki/Diagramas-de-Casos-de-Uso)
 
-### [Diagramas de Classe]()
+### [Diagramas de Classe](https://github.com/ifrs-alunos/CN-Space/wiki/Diagramas-de-Classes)
