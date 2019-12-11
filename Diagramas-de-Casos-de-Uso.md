@@ -37,5 +37,5 @@
 ![cadastro](https://i.imgur.com/9rdhPAK.png)  
 
 ### **Publicações**  
-![conteúdo](https://i.imgur.com/vw1o8A0.png)
+![conteúdo](https://i.imgur.com/1ek8x5x.png)
 
