@@ -34,4 +34,4 @@
 ## Use-cases por módulo:  
   
 ### **Cadastro**  
-![cadastro](https://i.imgur.com/o2VL5P7.png)  
+![cadastro](https://i.imgur.com/9rdhPAK.png)  
