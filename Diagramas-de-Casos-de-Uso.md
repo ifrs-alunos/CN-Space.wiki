@@ -30,3 +30,8 @@
 
 **Usuário:**  
 ![adm](https://i.imgur.com/8RoxCfV.png)  
+
+## Use-cases por módulo:  
+  
+### **Cadastro**  
+![cadastro](https://i.imgur.com/o2VL5P7.png)  
