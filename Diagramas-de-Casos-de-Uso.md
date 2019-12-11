@@ -29,4 +29,4 @@
 ![adm](https://i.imgur.com/b26jDLw.png)  
 
 **Usuário:**  
-![adm](https://i.imgur.com/QmhPixg.png)  
+![adm](https://i.imgur.com/8RoxCfV.png)  
