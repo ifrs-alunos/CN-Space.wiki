@@ -26,7 +26,7 @@
 
 ## Atualização da segunda versão:  
 **Administrador:**  
-![adm](https://i.imgur.com/b26jDLw.png)  
+![adm](https://i.imgur.com/hXHS53r.png)  
 
 **Usuário:**  
-![adm]([https://i.imgur.com/8RoxCfV.png](https://i.imgur.com/8RoxCfV.png))  
+![adm](https://i.imgur.com/8RoxCfV.png)  
