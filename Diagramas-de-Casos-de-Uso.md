@@ -24,3 +24,7 @@
 ### **Publicações**  
 ![conteúdo](https://i.imgur.com/GQ31Ag7.png)
 
+## Atualização da segunda versão:  
+**Administrador:**  
+![adm](https://i.imgur.com/b26jDLw.png)  
+
