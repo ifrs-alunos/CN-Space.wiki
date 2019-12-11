@@ -35,3 +35,7 @@
   
 ### **Cadastro**  
 ![cadastro](https://i.imgur.com/9rdhPAK.png)  
+
+### **Publicações**  
+![conteúdo](https://i.imgur.com/iDaeYHU.png)
+
