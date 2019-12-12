@@ -25,9 +25,9 @@
   	* Comportamento: O sistema deverá direcionar o usuário às informações correspondentes;  
 	* Saída: O sistema deverá “abrir” um quadro com informações sobre o personagem solicitado.  
 
-6. [RF006] O usuário poderá comentar as publicações de outros usuários:  
-	* Entrada: Mensagem do comentário no campo “comentar”;   
-  	* Comportamento: O sistema deverá gravar a mensagem e atualizar a publicação com o novo comentário;  
+6. [RF006] O usuário poderá criar tópicos de discussões, os quais poderão ser comentados pela comunidade:  
+	* Entrada: Selecionar o desenho no qual a discussão será baseada;   
+  	* Comportamento: O sistema deverá gravar um novo tópico ;  
 	* Saída: Confirmação ou motivo de erro.  
 
 7. [RF007] Postagem de conteúdos em geral:  
