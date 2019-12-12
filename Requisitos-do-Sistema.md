@@ -37,8 +37,7 @@
 
 **Requisitos Não-Funcionais**
 
-1. [RNF001] A aplicação deverá apresentar uma lista de animações do domínio Cartoon Network:  
-	* Comportamento: A aplicação deverá agrupar todos os títulos em uma lista visível ao usuário.;    
+1. [RNF001] A aplicação deverá apresentar uma lista de animações do domínio Cartoon Network; 
   
 2. [RNF002] Cada título (animação) deverá conter uma página com informações sobre ele;  
   
