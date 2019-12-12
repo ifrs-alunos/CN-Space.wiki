@@ -25,7 +25,7 @@
   	* Comportamento: O sistema deverá direcionar o usuário às informações correspondentes;  
 	* Saída: O sistema deverá “abrir” um quadro com informações sobre o personagem solicitado.  
 
-6. [RF006] O usuário poderá criar tópicos de discussões, os quais poderão ser comentados pela comunidade:  
+6. [RF006] O usuário poderá criar tópicos de discussões, os quais a comunidade poderá interagir:  
 	* Entrada: Selecionar o desenho no qual a discussão será baseada;   
   	* Comportamento: O sistema deverá gravar um novo tópico ;  
 	* Saída: Confirmação ou motivo de erro.  
