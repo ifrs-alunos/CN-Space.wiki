@@ -11,7 +11,7 @@
 	* Saída: Página inicial do sistema ou mensagem de erro informando por que os dados não são válidos.  
 
 3. [RF003] Gerenciar um perfil pessoal:  
-	* Entrada: Novas informações (alterações), como apelido ou senha;   
+	* Entrada: Novas informações (alterações), como apelido ou nome de usuário;   
   	* Comportamento: O sistema deverá atualizar os dados alterados;  
 	* Saída: Confirmação ou motivo de falha.  
 
